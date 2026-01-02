@@ -1,9 +1,9 @@
-import Counter from "./Counter.jsx";
+import Customer from "./Customer.jsx";
 
 function App() {
   return (
     <div className="container">
-      <Counter />
+      <Customer />
     </div>
   );
 }
