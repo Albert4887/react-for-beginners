@@ -9,8 +9,8 @@ function CustomerList({ customers }) {
         </tr>
       </thead>
       <tbody>
-        {customers.map((customer) => (
-          <tr key={customer.id}>
+        {customers.map((customer, index) => (
+          <tr key={index}>
             <td>{customer.id}</td>
             <td>{customer.name}</td>
             <td>{customer.email}</td>
