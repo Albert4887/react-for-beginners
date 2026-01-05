@@ -8,7 +8,10 @@ function AddCustomer({ setCustomers }) {
   function handleSubmit(e) {
     e.preventDefault();
     // console.log(id, name, email);
-    setCustomers((prevCustomers) => [...prevCustomers, { id, name, email }]);
+    setCustomers((prevCustomers) => [
+      ...prevCustomers,
+      { id, name, email, subscribed: false },
+    ]);
   }
 
   return (
