@@ -15,7 +15,7 @@ function Products() {
       <br />
       <button
         className="btn btn-primary"
-        onClick={() => navigate("products/details/apples/4")}
+        onClick={() => navigate("/products/details/apples/4")}
       >
         Apples
       </button>
