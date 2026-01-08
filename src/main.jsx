@@ -3,11 +3,14 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import { Provider } from "react-redux";
 import { store } from "./store";
+import Counter from "./Counter";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <Provider store={store}>
-      <div className="container">Hello</div>
+      <div className="container">
+        <Counter />
+      </div>
     </Provider>
   </StrictMode>
 );
