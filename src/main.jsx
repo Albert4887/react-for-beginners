@@ -5,13 +5,15 @@ import { Provider } from "react-redux";
 import { store } from "./store";
 import Counter from "./Counter";
 import Products from "./Products";
+import ProductDetails from "./ProductDetails";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <Provider store={store}>
-      <div className="container">
+      <div className="container text-center">
         <Counter />
         <Products />
+        <ProductDetails />
       </div>
     </Provider>
   </StrictMode>
