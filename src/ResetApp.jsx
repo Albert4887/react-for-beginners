@@ -1,16 +1,12 @@
 import { useDispatch } from "react-redux";
-import { resetProduct } from "./slices/productSlice";
+import { resetAll } from "./actions";
 
 function ResetApp() {
-
-    const dispatch = useDispatch();
+  const dispatch = useDispatch();
 
   return (
     <div>
-      <button
-        className="btn btn-danger"
-        onClick={() => dispatch(resetProduct())}
-      >
+      <button className="btn btn-danger" onClick={() => dispatch(resetAll())}>
         Reset App
       </button>
     </div>

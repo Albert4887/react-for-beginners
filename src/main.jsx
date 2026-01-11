@@ -11,7 +11,7 @@ import ResetApp from "./ResetApp";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <Provider store={store}>
-      <div className="container text-center">
+      <div className="container text-center mt-5">
         <ResetApp />
         <Counter />
         <Products />
